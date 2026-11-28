@@ -1,0 +1,6 @@
+{
+  "name": "prop-types",
+  "version": "15.8.1",
+  "main": "index.cjs",
+  "license": "MIT"
+}

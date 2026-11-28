@@ -1,0 +1,698 @@
+{
+  "sections": [
+    {
+      "slug": "resumen",
+      "label": "Resumen",
+      "pages": "2–3",
+      "title": "Efectividad teórica de la cobertura cambiaria con forwards para una importadora peruana, 2015–2025",
+      "lead": "Huaricallo Ccari Kevin Alex · Facultad de Economía, Universidad Nacional del Centro del Perú · Finanzas II · 25 de noviembre de 2026.",
+      "blocks": [
+        [
+          "h",
+          "Resumen"
+        ],
+        [
+          "p",
+          "Una empresa importadora con obligaciones en dólares e ingresos en soles desconoce cuánto costará su factura al vencimiento. Este estudio mide qué proporción de la varianza del cambio en ese costo habría eliminado un forward de compra a treinta días. Se utilizaron series diarias y mensuales del Banco Central de Reserva del Perú para 2015–2025. La base contiene 2 742 cotizaciones spot y 2 310 fechas con ambas tasas interbancarias para calcular el forward por paridad cubierta de intereses. Se compararon los pagos de 127 contratos teóricos no superpuestos para una obligación de USD 1, con cobertura íntegra y sin costos de transacción. La desviación estándar de la variación del pago cayó de S/ 0,05876 a S/ 0,00437 por dólar, lo que representa una reducción de varianza de 99,45 %. La cobertura parcial de la mitad del nominal redujo la varianza en 75,15 %. Sin embargo, el costo cubierto fue, en promedio, S/ 0,00198 mayor por dólar que la compra al vencimiento. La principal ventaja del escenario fue la previsibilidad del desembolso. Medir la protección realizada por una empresa requiere sus facturas, sus fechas de pago y los precios efectivamente pactados."
+        ],
+        [
+          "p",
+          "Palabras clave: cobertura cambiaria, contratos forward, riesgo cambiario, importaciones, efectividad de la cobertura"
+        ],
+        [
+          "h",
+          "Abstract"
+        ],
+        [
+          "p",
+          "A Peruvian importer with dollar liabilities and sol revenues faces uncertainty about the domestic-currency cost of an invoice at maturity. This study measures how much of the variance in changes in that cost a 30-day currency forward would have removed. Daily and monthly series from the Central Reserve Bank of Peru span 2015–2025. The dataset contains 2,742 spot observations and 2,310 dates with both interbank interest rates available to calculate theoretical forwards using covered interest parity. Payments were compared across 127 non-overlapping hypothetical contracts for a USD 1 payable, assuming full coverage and no transaction costs. The standard deviation of payment changes fell from PEN 0.05876 to PEN 0.00437 per dollar, a 99.45% reduction in variance. Hedging half the payable reduced variance by 75.15%. On average, however, the hedged payment exceeded the unhedged payment by PEN 0.00198 per dollar. The main benefit in this setting was greater payment predictability. Assessing a firm’s realized hedge effectiveness requires invoice-level information, actual payment dates, and executed forward prices."
+        ],
+        [
+          "p",
+          "Keywords: currency hedging, forward contracts, exchange rate risk, imports, hedging effectiveness"
+        ]
+      ]
+    },
+    {
+      "slug": "introduccion",
+      "label": "Introducción",
+      "pages": "4–5",
+      "title": "El problema de la importadora",
+      "lead": "Entre el pedido y el pago, una misma factura en dólares puede exigir más soles de los presupuestados.",
+      "blocks": [
+        [
+          "p",
+          "Una importadora que factura en soles y paga a su proveedor en dólares asume un riesgo entre el periodo que deben aceptar el pedido y el vencimiento. Una factura de USD 100 000 cuesta S/ 370 000 a un tipo de cambio de S/ 3,70. Si el dólar pasa a S/ 3,80, la misma mercadería exige S/ 10 000 más. El proveedor recibe lo pactado en el contrato y el ajuste recae sobre la caja o el margen de la empresa que importo. Si la empresa ya acordó el precio con el cliente antes de que la mercadería pase por aduanas, puede ser difícil cobrarle más después."
+        ],
+        [
+          "p",
+          "En el Perú, el tipo de cambio interbancario de venta vario entre S/ 2,9843 y S/ 4,1375 por dólar en las 2 742 fechas con cotización en el periodo desde 2015–2025, según las series del Banco Central de Reserva del Perú (BCRP). Para una importadora, el riesgo de una factura concreta depende del movimiento del dólar durante su plazo de pago. Por eso la comparación se hace en períodos de treinta días."
+        ],
+        [
+          "p",
+          "Un forward de compra permite fijar hoy el tipo de cambio de una obligación del futuro. La empresa puede sacrificar la oportunidad de comprar la parte cubierta a un precio más bajo si el sol se aprecia. A cambio, puede presupuestar el pago con anticipación. Por ello es necesario evaluar la factura y el derivado. Si el dólar baja, la empresa pierde en el contrato forward, pero necesita menos soles para pagar la factura. Así, el pago total se mantiene en el monto que había previsto."
+        ],
+        [
+          "h",
+          "Pregunta y contribución"
+        ],
+        [
+          "p",
+          "¿En qué medida la cobertura íntegra con un forward teórico a treinta días reduce la variabilidad del cambio en el costo en soles de una factura en dólares, frente a comprar la moneda al vencimiento? El objetivo es medir esa efectividad para una exposición representativa de una importadora peruana durante 2015–2025. La comparación utiliza una misma factura y unas mismas fechas de inicio y valoración en los dos escenarios. El nominal de USD 1 facilita interpretar cada diferencia como soles por dólar. Escalar ambas alternativas por un nominal constante preserva la reducción relativa de varianza."
+        ],
+        [
+          "p",
+          "El movimiento del spot determina cuánto cambia el pago sin cobertura. La diferencia entre el forward teórico y el spot inicial determina cuánto se aparta el pago cubierto del presupuesto de partida. El saldo neto mensual del mercado informa sobre las posiciones agregadas y su evolución. Esta última variable sirve para describir el entorno. El indicador de efectividad se calcula únicamente a partir de los pagos comparables por operación."
+        ],
+        [
+          "p",
+          "La elección de datos públicos permite reconstruir la trayectoria histórica y comprobar las transformaciones. La medición se refiere a una obligación hipotética, ya que las series del BCRP no identifican las facturas, condiciones bancarias ni márgenes de una empresa individual."
+        ]
+      ]
+    },
+    {
+      "slug": "antecedentes",
+      "label": "Antecedentes",
+      "pages": "5–9",
+      "title": "Antecedentes y estado del arte",
+      "lead": "Veinte estudios ayudan a delimitar la exposición cambiaria, la formación del precio y el alcance de la comparación.",
+      "blocks": [
+        [
+          "h",
+          "Moneda de facturación y financiamiento"
+        ],
+        [
+          "p",
+          "Para una importadora peruana que vende en soles, el primer paso es identificar en qué moneda debe pagar al proveedor. Boz et al. (2022) documentaron el uso persistente del dólar como moneda de facturación en 115 países. Así, una empresa peruana puede deber dólares incluso por una compra realizada en un país que utiliza otra moneda. El monto y el vencimiento de la factura indican cuántos dólares necesitará y en qué fecha."
+        ],
+        [
+          "p",
+          "La moneda también importa cuando el proveedor vende a crédito. Bruno y Shin (2023) encontraron que, al fortalecerse el dólar, los exportadores que dependían más del crédito bancario en esa moneda experimentaron mayores caídas tanto en el crédito como en las exportaciones. El importador puede fijar el tipo de cambio de su factura y seguir expuesto a que el proveedor modifique sus condiciones de crédito. Du y Schreger (2022) relacionaron la moneda de la deuda empresarial con el riesgo de crédito de los gobiernos en economías emergentes. Una misma empresa puede tener un préstamo en dólares y una factura pendiente en esa moneda. Aquí se estudia el pago de la factura, cuyo monto y vencimiento ya se conocen."
+        ],
+        [
+          "h",
+          "Del precio teórico del forward a la cotización bancaria"
+        ],
+        [
+          "p",
+          "Con un forward, la importadora acuerda hoy a qué precio comprará dólares en una fecha futura. Su precio teórico se calcula por paridad cubierta de intereses, a partir del tipo de cambio al contado y de las tasas en soles y dólares. Rime et al. (2022) mostraron que una operación que parece rentable al usar una tasa interbancaria puede dejar de serlo cuando se toma en cuenta el costo real de financiarla."
+        ],
+        [
+          "p",
+          "Du et al. (2023) estudiaron cómo los precios reflejan la posibilidad de que los bancos y otros intermediarios tengan menos capacidad para financiar operaciones. Cerutti y Zhou (2024) encontraron que, para las monedas emergentes estudiadas, las diferencias entre los precios de mercado y los que indica la paridad cubierta de intereses suelen ser mayores y más variables que para muchas monedas del Grupo de los Diez (G10). En el caso peruano, las tasas interbancarias permiten calcular un precio de referencia. Para conocer el precio que habría conseguido la importadora se necesitaría la cotización ofrecida por su banco."
+        ],
+        [
+          "p",
+          "Kumar et al. (2026) observaron que las primas realizadas en los forwards sobre el dólar australiano frente al estadounidense variaban según el período y el vencimiento. Akdogan et al. (2026) estudiaron en Turquía cómo la prima de riesgo y la diferencia entre tasas de interés ayudan a explicar las expectativas cambiarias a distintos plazos. En el ejercicio peruano, el precio a treinta días se usa para simular un pago pactado de antemano. La cotización al vencimiento se conoce después."
+        ],
+        [
+          "h",
+          "Qué buscan las empresas al cubrirse"
+        ],
+        [
+          "p",
+          "Hecht y Lampenius (2023) compararon la exposición cambiaria de las empresas antes y después de usar derivados. Encontraron que alrededor de cuatro quintas partes de la exposición analizada se gestionaban con estrategias que reducían el riesgo. Para aplicar esa idea a una factura, interesa conocer cuántos dólares debe comprar la empresa y qué proporción de ese importe cubre el contrato. Si cubre la mitad, todavía comprará la otra mitad al tipo de cambio del vencimiento."
+        ],
+        [
+          "p",
+          "Das y Kumar (2023) estudian 61 multinacionales indias y estiman la relación entre cobertura financiera y valor empresarial medido con la Q de Tobin. Sun et al. (2026) encuentran que el efecto estimado de los derivados sobre el valor de manufactureras chinas depende del modelo y del nivel de apalancamiento. El valor de una firma incorpora expectativas de ventas, inversiones y financiación. La variación del pago de una factura identifica un mecanismo de gestión más específico y puede estimarse con menos supuestos acerca de la estructura empresarial."
+        ],
+        [
+          "p",
+          "Lee et al. (2024) evaluaron estrategias de cobertura con la libra esterlina bajo cuatro estados del mercado. En esas estrategias, la proporción cubierta podía ajustarse según el comportamiento del tipo de cambio. En la simulación peruana se elige de antemano qué porcentaje de la factura se cubrirá a treinta días. Así se pueden comparar las estrategias en las mismas fechas, incluso cuando el dólar termina bajando."
+        ],
+        [
+          "h",
+          "Volatilidad del tipo de cambio y condiciones financieras"
+        ],
+        [
+          "p",
+          "La volatilidad mide cuánto se dispersan las variaciones diarias del tipo de cambio alrededor de su promedio. En Chile, Jara y Piña (2023) encontraron que la intervención cambiaria iniciada a fines de 2019 redujo la volatilidad y la probabilidad de que continuara un período de fluctuaciones altas. Hassan et al. (2023) explicaron, mediante un modelo teórico, cómo una política de estabilización cambiaria puede modificar el riesgo que perciben los inversionistas y el costo del capital. La serie peruana permite ubicar los períodos en que el dólar fluctuó más. Para atribuir alguno a una intervención sería necesario evaluar esa medida por separado."
+        ],
+        [
+          "p",
+          "Jiang et al. (2024) estudiaron cómo la demanda internacional de activos en dólares considerados seguros puede influir en las condiciones financieras mundiales. Della Corte et al. (2023) mostraron que el costo de protegerse frente al impago de un gobierno, medido en distintas monedas, aporta información sobre los rendimientos cambiarios. Wang y Liang (2024) también documentaron relaciones entre el tipo de cambio, el riesgo de crédito soberano y la volatilidad en mercados emergentes. Determinar si esos factores explican una fluctuación del sol exigiría contrastar la serie peruana con datos de crédito y demanda de dólares del mismo período."
+        ],
+        [
+          "h",
+          "Estabilidad financiera, anuncios y horario de valoración"
+        ],
+        [
+          "p",
+          "Oyewole et al. (2026) estudiaron la relación entre volatilidad cambiaria y estabilidad financiera en 80 empresas europeas y examinaron indicadores de liquidez y endeudamiento. Elgharib et al. (2025) analizaron la reacción bursátil al anuncio de devaluación en Egipto y encontraron poca evidencia estadística de una reacción generalizada en los rendimientos de las acciones. En una factura en dólares, el resultado de interés es cuántos soles necesita la importadora el día del pago. Ese desembolso puede calcularse para cada operación simulada, mientras que evaluar la liquidez o el valor de toda la empresa exige conocer también sus ingresos, activos y demás obligaciones."
+        ],
+        [
+          "p",
+          "Krohn et al. (2024) identificaron patrones en los movimientos de las divisas dentro de un mismo día, alrededor de las horas en que se fijan los tipos de cambio de referencia. Para una importadora, esto significa que la cotización publicada para una fecha puede diferir del precio al que compró dólares esa mañana. Por ello, el estudio utiliza una misma serie diaria de venta interbancaria para comparar las estrategias y registra tanto el vencimiento pactado como la fecha de la cotización utilizada. Para cada factura se calcula la diferencia entre el pago en soles y el presupuesto inicial. La efectividad se mide por la reducción de la varianza de esas diferencias al aplicar la cobertura teórica."
+        ]
+      ]
+    },
+    {
+      "slug": "metodologia",
+      "label": "Materiales y métodos",
+      "pages": "9–13",
+      "title": "Cómo se construyó el escenario",
+      "lead": "La unidad de comparación es una factura hipotética de USD 1, con un vencimiento de treinta días calendario.",
+      "blocks": [
+        [
+          "h",
+          "Diseño y unidad de observación"
+        ],
+        [
+          "p",
+          "Para desarrollar este estudio utilizamos series secundarias y una comparación retrospectiva de pagos. La matriz diaria contiene todas las fechas de 2015–2025 con spot positivo y válido. Una submuestra distinta contiene las fechas en que se dispone de ambas tasas para estimar el forward. A partir de ellas se eligen inicios sucesivos para construir contratos comparables. La fila diaria, el mes de saldo y la operación son tres unidades de análisis. Conservarlas separadas permite saber qué significa cada tamaño muestral."
+        ],
+        [
+          "p",
+          "La fecha inicial es el 1 de enero de 2015 y el corte el 31 de diciembre de 2025. La primera cotización disponible dentro de ese intervalo corresponde al 5 de enero de 2015. La extracción diaria incorpora una premuestra desde el 1 de octubre de 2014 para que la primera ventana de volatilidad cuente ya con retornos anteriores. Los saldos originales comienzan en enero de 2014, de modo que diciembre de ese año está disponible para la alineación metodológica de las filas de enero de 2015."
+        ],
+        [
+          "p",
+          "En cada operación se supone una factura de USD 1, se fija un plazo de treinta días calendario y se comparan dos estrategias con el mismo tipo inicial y la misma fecha de valoración final."
+        ],
+        [
+          "h",
+          "Fuentes y extracción"
+        ],
+        [
+          "p",
+          "Las series proceden de BCRPData (BCRP, s. f.). Su API entrega en una respuesta JSON las tres series diarias PD04638PD, PD04692MD y PD04693MD. Corresponden al tipo de cambio interbancario de venta en soles por dólar y a las tasas interbancarias en moneda nacional y extranjera. El programa 01_extraccion_api.py guarda la respuesta original, comprueba el número de series y exporta las observaciones a una tabla. La unidad del spot es S/ por USD y las tasas se expresan en porcentajes anuales."
+        ],
+        [
+          "p",
+          "Para los saldos, 02_scraping_web.py obtiene la tabla HTML histórica del BCRP, verifica sus encabezados y extrae los datos de compras, ventas y posición neta. PN09544TM y PN09547TM son saldos de compras y ventas. PN09550TM es el saldo neto oficial utilizado en la matriz. Las tres series se expresan en millones de dólares. La suma calculada de compras y ventas se conserva como auxiliar de trazabilidad. La resta o suma manual de columnas no sustituye el saldo neto difundido por la fuente."
+        ],
+        [
+          "p",
+          "Se conservaron 2 936 períodos diarios crudos con premuestra y 144 meses de saldos de 2014–2025. Después de restringir la muestra quedan 2 742 días con spot y 132 meses de saldos. El Anexo A contiene los endpoints y las huellas SHA-256. El Anexo B documenta los campos del archivo que utiliza el análisis y el Anexo C describe la secuencia de los programas."
+        ],
+        [
+          "h",
+          "Depuración, paridad y punto swap"
+        ],
+        [
+          "p",
+          "El programa 03_limpieza_datos.py normaliza las fechas, reconoce abreviaturas mensuales, convierte los valores y separa los ausentes del cero. La base contiene cero duplicados diarios y cero duplicados mensuales. La ausencia de una tasa no elimina el spot. Cinco filas carecen de tasa en soles y 431 de tasa en dólares. Hay cuatro ausencias simultáneas. En consecuencia, 432 filas carecen del par completo y quedan 2 310 precios teóricos calculables. Los datos de tasas faltantes no se interpolan."
+        ],
+        [
+          "p",
+          "La estimación parte de la paridad cubierta de intereses. Rime et al. (2022) muestran que los costos de financiación y las restricciones de los intermediarios pueden generar diferencias entre el precio de paridad y la cotización de mercado. Sea S el spot inicial, iPEN la tasa anual en soles, iUSD la tasa anual en dólares y τ la proporción 30/360. Las tasas están expresadas en porcentajes. Las dos fórmulas que se aplican en cada fila completa son"
+        ],
+        [
+          "f",
+          "F = S × [1 + (iPEN/100) × τ] / [1 + (iUSD/100) × τ]",
+          "forward"
+        ],
+        [
+          "f",
+          "Punto swap = F − S",
+          "swap"
+        ],
+        [
+          "p",
+          "Para conseguir un dólar a plazo se compara el rendimiento de una inversión en soles con el de una en dólares. Con tasas iguales el cociente es uno. Cuando la tasa en soles es mayor, el precio sintético supera al spot. La convención de interés simple y el plazo común facilitan reproducir esa relación. Las tasas observadas son aproximaciones a la financiación a treinta días, y las condiciones marginales que afronta el cliente pueden diferir de ellas."
+        ],
+        [
+          "h",
+          "Volatilidad y tratamiento de las dos frecuencias"
+        ],
+        [
+          "p",
+          "El retorno de una fecha es el logaritmo natural del spot dividido entre el spot válido anterior. La dispersión se calcula con los últimos 21 retornos, incluido el de la fecha de la fila. La desviación estándar muestral usa veinte grados de libertad. El producto por la raíz de 252 expresa la magnitud en términos anuales y el factor cien permite leerla como porcentaje. Los fines de semana y los huecos de cotización no reciben retornos artificiales."
+        ],
+        [
+          "f",
+          "r(t) = ln(S(t) / Sprev)",
+          "return"
+        ],
+        [
+          "f",
+          "σ(t) = 100 × √252 × DE muestral(r(t−20), …, r(t))",
+          "volatility"
+        ],
+        [
+          "p",
+          "El saldo neto se asigna a las filas diarias suponiendo que el valor de un mes está disponible desde el primer día del siguiente. Por ejemplo, cada fecha de enero de 2015 recibe el saldo de diciembre de 2014. Se selecciona el último saldo con fecha de disponibilidad supuesta igual o anterior a la fila. Se conservan el mes de origen, la antigüedad y un indicador que identifica el rezago exacto. En las 2 742 filas se obtuvo el saldo de exactamente un mes atrás."
+        ],
+        [
+          "h",
+          "Contratos, vencimiento y efectividad"
+        ],
+        [
+          "p",
+          "La primera operación comienza en la primera fecha elegible. El vencimiento se fija treinta días después. Si falta cotización ese día, el programa toma la primera disponible dentro de los siete días posteriores y dentro del período de estudio. El siguiente contrato puede iniciarse el día en que se valora el anterior o después. La comparación no acumula 30 contratos sobre muchos de los mismos días de mercado. Se guardan inicio, vencimiento contractual y fecha de valoración observada."
+        ],
+        [
+          "p",
+          "Sean S₀ el spot inicial, S₁ el spot de valoración final y F el forward fijado. Para el importador, el flujo teórico del derivado es S₁ − F. Al sustraer ese flujo del pago spot obtiene F como pago cubierto. Lee et al. (2024) evalúan la cobertura de carteras por la reducción de la varianza de sus rendimientos. Aquí se aplica ese criterio al cambio en el pago de la factura frente al presupuesto inicial S₀. Para los mismos contratos se calcula"
+        ],
+        [
+          "f",
+          "ΔU = S₁ − S₀ ΔC = F − S₀",
+          "changes"
+        ],
+        [
+          "f",
+          "HE = 1 − Var(ΔC) / Var(ΔU)",
+          "effectiveness"
+        ],
+        [
+          "p",
+          "La varianza es muestral y utiliza los mismos pares. Un valor de 0 indica igual dispersión y uno de 1, eliminación completa de la varianza de los cambios respecto del presupuesto."
+        ],
+        [
+          "f",
+          "Δ(h) = (1 − h)ΔU + hΔC",
+          "partial"
+        ],
+        [
+          "p",
+          "El proyecto ofrece los extremos y el artículo reconstruye los porcentajes intermedios a partir del CSV de 127 contratos, manteniendo fechas y precios."
+        ]
+      ]
+    },
+    {
+      "slug": "resultados",
+      "label": "Resultados",
+      "pages": "13–21",
+      "title": "Qué cambió al fijar el tipo de cambio",
+      "lead": "Los pagos se comparan en las mismas fechas y se evalúan tanto su dispersión como su nivel medio.",
+      "blocks": [
+        [
+          "h",
+          "Los descriptivos y sus denominadores"
+        ],
+        [
+          "p",
+          "La Tabla 1 recoge el resumen de 04_analisis.py. La volatilidad media es la media de un indicador anualizado calculado en cada fecha. La desviación estándar de 0,2554 del spot, por otra parte se refiere al nivel del tipo de cambio en once años. Para comparar precios iniciales debe respetarse el conjunto de fechas disponibles de cada variable. El Anexo D reproduce la salida gráfica original de esta tabla y permite cotejar sus cifras con la versión editable."
+        ],
+        [
+          "p",
+          "El promedio de 3,5596 del forward corresponde a 432 fechas menos que el promedio spot. Restar ambos promedios no estima la prima media. La prima debe construirse fila por fila, restringiendo el spot y el forward al mismo conjunto de días. Este detalle es especialmente importante en los años con más tasas faltantes."
+        ],
+        [
+          "h",
+          "Disponibilidad anual y evolución del spot"
+        ],
+        [
+          "p",
+          "La Tabla 2 permite identificar qué años son los que determinan más fuertemente los resultados de la simulación. En 2019 solo 95 de 249 fechas spot tuvieron las dos tasas. Desde 2022 hasta 2025 todas las cotizaciones spot de cada año permitieron calcular el forward. Esa diferencia de cobertura importa antes de atribuir una variación en la cantidad de contratos a una decisión de la empresa."
+        ],
+        [
+          "p",
+          "El spot medio más alto ocurrió en 2021, mientras que la volatilidad anual media más alta ocurrió en 2022. El nivel del costo promedio de adquirir dólares y la dispersión de sus movimientos son características distintas de la experiencia del importador."
+        ],
+        [
+          "h",
+          "Tipo de cambio, tasas y posición de forwards"
+        ],
+        [
+          "p",
+          "En la Figura 1, la proximidad de ambas curvas refleja el peso del spot inicial en la fórmula y la brevedad del plazo. La comparación económica relevante al vencimiento enfrenta el forward pactado con el spot treinta días después. El menor spot fue S/ 2,9843 el 6 de enero de 2015, y el máximo fue S/ 4,1375 el 30 de septiembre de 2021."
+        ],
+        [
+          "p",
+          "La Figura 2 ayuda a identificar cuándo cambia el signo del punto swap y por qué no aparece un precio teórico en las fechas sin tasa en dólares."
+        ],
+        [
+          "p",
+          "La Figura 3 presenta la volatilidad móvil, con un máximo de 16,61 % anualizado el 7 de junio de 2021 y un mínimo de 0,97 % el 11 de septiembre de 2017. Un máximo de nivel en septiembre y un máximo de volatilidad en junio de 2021 son compatibles. El segundo identifica una ventana con variaciones dispersas. La fecha de un extremo no basta para atribuirlo a un evento determinado."
+        ],
+        [
+          "p",
+          "La posición neta mensual de la Figura 4 fue negativa en 126 de los 132 meses. El promedio mensual ascendió a −5 404,87 millones de dólares, frente a −5 349,05 millones cuando el saldo rezagado se pondera por días de cotización. El saldo de diciembre de 2014 entra en enero de 2015 y el de diciembre de 2025 queda fuera del panel diario. Un saldo neto próximo a cero puede coexistir con fuertes posiciones de compra y venta. A partir de esa cifra no puede recuperarse la cantidad de importadores cubiertos."
+        ],
+        [
+          "h",
+          "Efectividad de los 127 contratos"
+        ],
+        [
+          "table",
+          3
+        ],
+        [
+          "p",
+          "Hubo 81 valoraciones en la fecha contractual. Otras 37 se desplazaron un día, seis se desplazaron dos días y tres se desplazaron tres días. Se excluyeron 17 inicios candidatos cuyo vencimiento excedía el 31 de diciembre de 2025. Las exclusiones corresponden a fechas candidatas al final de la muestra. No hubo exclusiones adicionales por falta de valoración dentro del período."
+        ],
+        [
+          "p",
+          "La razón entre la varianza cubierta y la descubierta fue 0,00554156. Al restarla de uno, la efectividad fue 0,99445844, equivalente a una reducción de varianza del 99,45 %. En términos de desviación estándar la reducción fue 92,56 %. La cobertura fijó el desembolso nominal de cada contrato. Al comparar contratos persiste dispersión porque la diferencia entre precio fijado y spot inicial cambia con el diferencial de tasas y con el spot de partida. La variación media cubierta superó en S/ 0,00198 por dólar a la descubierta, pese a la fuerte protección frente a fluctuaciones."
+        ],
+        [
+          "h",
+          "Sensibilidad al porcentaje cubierto"
+        ],
+        [
+          "table",
+          4
+        ],
+        [
+          "p",
+          "La reducción de varianza no crece en proporción directa al nominal cubierto. Para cobertura parcial la varianza contiene el cuadrado de las ponderaciones y un término de covarianza entre las dos variaciones. Esto explica por qué cubrir la mitad del nominal redujo más de la mitad de la varianza en esta muestra. El porcentaje de 75,15 % es una propiedad numérica de estos pagos."
+        ],
+        [
+          "p",
+          "El modelo exploratorio original estima una pendiente de 0,083259 y un intercepto de −0,000078 al relacionar la prima porcentual sintética, 100 × (F/S − 1), con el diferencial de tasas en 2 310 fechas. La pendiente próxima a 30/360 refleja que ambas variables comparten la misma fórmula. Medir cómo el diferencial explica un precio de mercado exigiría cotizaciones forward independientes de ese cálculo."
+        ],
+        [
+          "h",
+          "Tres operaciones y el signo del pago"
+        ],
+        [
+          "table",
+          5
+        ],
+        [
+          "p",
+          "En el primer contrato, comprar la moneda al contado al vencimiento costaba S/ 3,06286. El flujo favorable permite al importador pagar en términos netos S/ 2,99921. Si hubiera presupuestado al spot inicial, el aumento del costo habría sido S/ 0,07200 sin cobertura y S/ 0,00835 con ella. Esta diferencia ilustra por qué medir solo la liquidación del derivado omite parte de la exposición."
+        ],
+        [
+          "p",
+          "Para una factura de USD 100 000, los dos extremos equivalen aproximadamente a S/ 15 653 a favor y S/ 14 445 en contra del comprador respecto de adquirir dólares al vencimiento. Son escalas ilustrativas bajo idéntico precio y ausencia de costos. En el conjunto completo el flujo del derivado fue positivo en 57 operaciones y negativo en 70."
+        ]
+      ]
+    },
+    {
+      "slug": "discusion",
+      "label": "Discusión y límites",
+      "pages": "21–24",
+      "title": "Qué explica la efectividad estimada",
+      "lead": "El resultado depende del supuesto de una fecha de pago conocida, un nominal fijo y un precio forward calculado.",
+      "blocks": [
+        [
+          "h",
+          "Qué representa el 99,45 %"
+        ],
+        [
+          "p",
+          "El denominador mide cuánto se habría apartado el pago efectivo del importe presupuestado al spot inicial en cada operación. El numerador mide esa misma diferencia con el precio fijado a treinta días. Dentro de una operación íntegramente cubierta, el pago queda fijado desde la contratación. Entre operaciones, el punto swap cambia. Una HE próxima a uno es compatible con esa dispersión residual. Contesta cuánto se estabilizó el cambio del costo al cubrir cada factura y no cuánto habría variado el costo total de importar a lo largo de once años."
+        ],
+        [
+          "p",
+          "Los cambios de la media y de la varianza merecen un seguimiento separado. Una comisión constante por dólar elevaría el costo medio conservando la varianza de los cambios, si todo lo demás permaneciera igual. Una comisión variable podría afectar a ambos. Comparar el menor costo promedio de una alternativa con la menor dispersión de la otra nos exige conocer cuánto margen de caja tiene la empresa y cuánto le costaría afrontar un faltante inesperado. La simulación reporta ambas magnitudes para que ese equilibrio sea visible."
+        ],
+        [
+          "p",
+          "La cobertura íntegra supone que la fecha y el nominal están confirmados. Si un proveedor adelanta una entrega, la empresa podría necesitar dólares antes de cobrar el derivado. Si cancela parte del pedido, la empresa podría conservar una posición financiera superior a la exposición comercial. Esas condiciones explican por qué el caso de USD 1 funciona como referencia para una obligación definida."
+        ],
+        [
+          "h",
+          "Contraste con la literatura financiera"
+        ],
+        [
+          "p",
+          "Rime et al. (2022), Du et al. (2023) y Cerutti y Zhou (2024) muestran desde perspectivas diferentes que las condiciones de los intermediarios y las desviaciones de paridad importan para formar precios. El resultado peruano se obtuvo con referencias de financiación interbancaria. Para medir el efecto del banco sobre la protección real se requeriría registrar su cotización forward de venta al cliente en la misma fecha, hora, plazo y nominal. Una diferencia media entre la cotización comercial y el precio calculado afectaría el costo. Su variación entre fechas también afectaría la efectividad."
+        ],
+        [
+          "p",
+          "Los análisis de Akdogan et al. (2026) y Kumar et al. (2026) subrayan la sensibilidad de las primas a la moneda y al horizonte. La HE de treinta días no se transforma en una HE trimestral multiplicándola por tres. Habría que volver a fijar la curva de tasas, seleccionar los nuevos vencimientos y observar otro conjunto de movimientos spot. Krohn et al. (2024) añaden el problema intradiario. La cotización diaria y el precio al que la empresa obtuvo los dólares pueden llevar la misma fecha y ser distintos."
+        ],
+        [
+          "p",
+          "En la muestra, 46 valoraciones se desplazaron al primer día disponible posterior al vencimiento contractual. Un calendario bancario efectivo podría establecer otra regla para fines de semana y feriados. En un caso real interesaría además saber cómo se financió la factura durante ese intervalo y a qué hora se calculó la liquidación."
+        ],
+        [
+          "h",
+          "Contraste con la evidencia de empresas y comercio"
+        ],
+        [
+          "p",
+          "Hecht y Lampenius (2023) estudian ratios de cobertura elegidos por las firmas y Lee et al. (2024) comparan estrategias que responden al estado de mercado. Aquí el ratio se fija antes de observar cómo cerrará cada contrato. El ejercicio peruano muestra qué grado de dispersión habría correspondido a cada porcentaje aplicado siempre de la misma forma. Elegir un porcentaje óptimo para una empresa exigiría conocer caja, cancelaciones, cobros en dólares y costos de acceso al derivado."
+        ],
+        [
+          "p",
+          "Das y Kumar (2023) y Sun et al. (2026) vinculan la cobertura al valor de la empresa y examinan diferencias entre firmas. Oyewole et al. (2026) incorporan indicadores contables de estabilidad, y Elgharib et al. (2025) miden retornos accionarios alrededor de un anuncio cambiario. En los datos peruanos, una varianza menor del pago no determina el impacto sobre rentabilidad, endeudamiento o cotización bursátil. Cada resultado requiere información propia del balance o del mercado de acciones."
+        ],
+        [
+          "p",
+          "Boz et al. (2022) aportan el punto de partida práctico para transferir el método: identificar la moneda contractual. Bruno y Shin (2023) y Du y Schreger (2022) explican por qué importan además las condiciones de crédito y la moneda del pasivo. Si un cobro en dólares coincide en fecha e importe con parte de la factura, cubrir el total comercial sobreestimaría la necesidad de comprar divisas. La exposición que se compara en la simulación debe corresponder, en una empresa, al faltante efectivo."
+        ],
+        [
+          "h",
+          "Contexto macrofinanciero y límites del diseño"
+        ],
+        [
+          "p",
+          "Jara y Piña (2023) y Hassan et al. (2023) ayudan a distinguir la volatilidad de una política que intenta estabilizarla. Jiang et al. (2024) proponen un canal global asociado a los activos seguros, y Della Corte et al. (2023) y Wang y Liang (2024) incorporan información del riesgo de crédito. La serie peruana describe el movimiento realizado, pero el proyecto carece de datos de esos factores y de una estrategia para separar sus efectos. Atribuirles episodios concretos introduciría una explicación que no se desprende del ejercicio."
+        ],
+        [
+          "p",
+          "El rezago mensual reduce el uso anticipado del saldo del propio mes, aunque no reconstruye cuándo se publicaron o revisaron las observaciones. Si un saldo se publicó a mediados del mes siguiente, la asignación desde el primer día adelanta información en algunas filas. Esa limitación sería central en una estrategia que decidiera cuándo cubrir según el saldo. En este estudio, el porcentaje se fija independientemente del saldo y la HE utiliza únicamente spot y forward por operación."
+        ],
+        [
+          "p",
+          "La secuencia de contratos depende de la fecha inicial y de la disponibilidad conjunta de tasas. En 2019 y 2020 se iniciaron diez contratos por año, mientras que hubo doce en varios otros años. Evitar superposición reduce la reutilización del mismo movimiento de mercado. No demuestra independencia estadística. El 99,45 % es un resultado histórico descriptivo condicionado a la regla empleada. La dispersión futura de los pagos y el efecto causal en empresas requieren evidencia distinta."
+        ]
+      ]
+    },
+    {
+      "slug": "conclusiones",
+      "label": "Conclusiones",
+      "pages": "24–25",
+      "title": "La previsibilidad del pago",
+      "lead": "Las 127 operaciones permiten medir la estabilidad del desembolso y ponerla en relación con su costo medio.",
+      "blocks": [
+        [
+          "p",
+          "La cobertura íntegra con un forward teórico a treinta días redujo en 99,45 % la varianza del cambio en el costo en soles de una factura en dólares. La estimación compara 127 operaciones no superpuestas durante 2015–2025 y supone nominal constante y ausencia de costos de transacción. La desviación estándar disminuyó de S/ 0,05876 a S/ 0,00437 por dólar. Cubrir la mitad del nominal redujo la varianza en 75,15 % sobre exactamente las mismas fechas."
+        ],
+        [
+          "p",
+          "La protección se manifestó en la previsibilidad de la caja. En promedio, el pago cubierto fue S/ 0,00198 por dólar mayor que la compra al vencimiento. Además, en 70 operaciones la liquidación del derivado fue desfavorable por separado. Los dos resultados son compatibles con estabilizar el margen. Evaluar conjuntamente la factura y el derivado permite describir el objetivo financiero que cumplió la cobertura."
+        ],
+        [
+          "p",
+          "Para una tesorería peruana, el primer paso consiste en identificar obligaciones firmes en dólares y restar los cobros confirmados que estarán disponibles a tiempo. Sobre la necesidad neta puede compararse la cotización bancaria con el presupuesto de la operación. Registrar precios pactados, nominales, comisiones, fechas exigibles y fecha real de pago permitiría aplicar el mismo contraste a resultados empresariales. Los saldos agregados del BCRP describen el mercado y su evolución histórica, pero no identifican el porcentaje de facturas que efectivamente cubrió una empresa."
+        ]
+      ]
+    },
+    {
+      "slug": "anexos",
+      "label": "Anexos A–D",
+      "pages": "29–32",
+      "title": "Datos y reproducibilidad",
+      "lead": "Procedencia de las series, definición de las variables y pasos para repetir la comparación.",
+      "blocks": [
+        [
+          "h",
+          "Anexo A · Datos, procedencia y verificación de integridad"
+        ],
+        [
+          "p",
+          "El corte del estudio es el 31 de diciembre de 2025. El archivo JSON diario se descargó el 22 de noviembre de 2026 a las 17:00:08 UTC y ocupa 191 015 bytes. La tabla HTML mensual se descargó el mismo día a las 17:00:10 UTC y ocupa 86 988 bytes. Los enlaces siguientes identifican las series diarias y mensuales consultadas en BCRPData (BCRP, s. f.)."
+        ],
+        [
+          "p",
+          "Las siguientes huellas SHA-256 identifican los archivos exactos verificados. El primer identificador corresponde al JSON, el segundo al HTML y el tercero a datos_procesados_2024200502H.csv."
+        ],
+        [
+          "hash",
+          "Archivo JSON diario",
+          "34705624eba236e0b63a19e387a44d8f261f5bb403fb670acdbf325034a814bf"
+        ],
+        [
+          "hash",
+          "Tabla HTML mensual",
+          "048ded55cfc4e991bc0b7201058bfe00a7ce43e6f375e18dae47ba8ef0f4e28f"
+        ],
+        [
+          "hash",
+          "Matriz diaria procesada",
+          "7753b44747178868738342c9a4fcda72ffcef003538fa1a6be109d10937178bd"
+        ],
+        [
+          "p",
+          "En PowerShell, Get-FileHash -Algorithm SHA256 seguido de la ruta del archivo permite repetir la comprobación. El hash corresponde a los bytes guardados. Exportar otra vez el CSV puede cambiar su huella por la codificación o los saltos de línea."
+        ],
+        [
+          "h",
+          "Anexo B · Diccionario de la base diaria"
+        ],
+        [
+          "p",
+          "El CSV principal contiene las siguientes quince columnas. El saldo oficial PN09550TM se conserva con su signo. La disponibilidad del dato es supuesta y su antigüedad se calcula en meses calendario."
+        ],
+        [
+          "dictionary",
+          ""
+        ],
+        [
+          "p",
+          "Nota. El archivo mensual conserva adicionalmente compras, ventas y saldo bruto calculado. El indicador de volatilidad emplea 252 sesiones para la anualización."
+        ],
+        [
+          "h",
+          "Anexo C · Datos, código y contraste de las salidas"
+        ],
+        [
+          "p",
+          "Los parámetros se definen en config.json. La secuencia de ejecución es 01_extraccion_api.py, 02_scraping_web.py, 03_limpieza_datos.py y 04_analisis.py. ejecutar_todo.py llama a los cuatro programas en ese orden. La matriz utilizada es datos_procesados/datos_procesados_2024200502H.csv. El archivo calidad.json registra los faltantes, los duplicados y los parámetros. Los programas y resultados analizados corresponden a la versión con rezago mensual t − 1."
+        ],
+        [
+          "p",
+          "La carpeta salidas contiene estadisticas_descriptivas.csv, modelo_exploratorio.json, operaciones_escenario_teorico.csv y efectividad_teorica.json. Las cuatro imágenes de series se llaman 01_tipo_cambio.png, 02_tasas.png, 03_volatilidad.png y 04_saldos.png. La tabla descriptiva original se conserva en 05_tabla_descriptivos.png. El proyecto las reúne en reporte_graficos.pdf."
+        ],
+        [
+          "p",
+          "Para replicar el indicador a partir del CSV de operaciones se leen las columnas variacion_sin_cobertura y variacion_con_cobertura_teorica, se calcula la varianza muestral de cada una y se divide la segunda entre la primera. Un resultado de 0,9944584365370434 para uno menos el cociente reproduce el archivo JSON. Para cobertura parcial se sustituye cada valor cubierto por la combinación ponderada de ambas columnas y se mantiene fijo el denominador."
+        ],
+        [
+          "p",
+          "El cotejo exige utilizar los mismos 127 pares antes de redondear. Los valores impresos en las tablas se redondean al final. Emplear los promedios de las series diarias o toda la columna de 2 310 forwards en lugar de los pagos a vencimiento estimaría una magnitud diferente."
+        ],
+        [
+          "h",
+          "Anexo D · Salida original de las estadísticas descriptivas"
+        ],
+        [
+          "p",
+          "La Tabla D1 reproduce el archivo de imagen generado por el programa de análisis. La columna de frecuencia distingue el saldo mensual oficial, con 132 observaciones, del saldo mensual rezagado y repetido en las 2 742 fechas diarias. El archivo estadisticas_descriptivas.csv conserva los mismos resultados con precisión completa."
+        ]
+      ]
+    }
+  ],
+  "references": [
+    {
+      "text": "Akdogan, I. U., Halicioglu, F., & Demir, I. (2026). Measuring currency risk premium: The case of Turkey. International Journal of Finance & Economics, 31(1), 4–28.",
+      "doi": "https://doi.org/10.1002/ijfe.3126"
+    },
+    {
+      "text": "Boz, E., Casas, C., Georgiadis, G., Gopinath, G., Le Mezo, H., Mehl, A., & Nguyen, T. (2022). Patterns of invoicing currency in global trade: New evidence. Journal of International Economics, 136, Artículo 103604.",
+      "doi": "https://doi.org/10.1016/j.jinteco.2022.103604"
+    },
+    {
+      "text": "Bruno, V., & Shin, H. S. (2023). Dollar and exports. The Review of Financial Studies, 36(8), 2963–2996.",
+      "doi": "https://doi.org/10.1093/rfs/hhad005"
+    },
+    {
+      "text": "Cerutti, E., & Zhou, H. (2024). Uncovering CIP deviations in emerging markets: Distinctions, determinants, and disconnect. IMF Economic Review, 72(1), 196–252.",
+      "doi": "https://doi.org/10.1057/s41308-023-00222-x"
+    },
+    {
+      "text": "Das, J. P., & Kumar, S. (2023). The dynamic effect of corporate financial hedging on firm value: The case of Indian MNCs. Borsa Istanbul Review, 23(3), 696–708.",
+      "doi": "https://doi.org/10.1016/j.bir.2023.01.010"
+    },
+    {
+      "text": "Della Corte, P., Jeanneret, A., & Patelli, E. D. S. (2023). A credit-based theory of the currency risk premium. Journal of Financial Economics, 149(3), 473–496.",
+      "doi": "https://doi.org/10.1016/j.jfineco.2023.06.002"
+    },
+    {
+      "text": "Du, W., Hébert, B., & Huber, A. W. (2023). Are intermediary constraints priced? The Review of Financial Studies, 36(4), 1464–1507.",
+      "doi": "https://doi.org/10.1093/rfs/hhac050"
+    },
+    {
+      "text": "Du, W., & Schreger, J. (2022). Sovereign risk, currency risk, and corporate balance sheets. The Review of Financial Studies, 35(10), 4587–4629.",
+      "doi": "https://doi.org/10.1093/rfs/hhac001"
+    },
+    {
+      "text": "Elgharib, W. A., Elmarzouky, M., & Shohaieb, D. (2025). How do stock returns respond to a currency devaluation announcement? Journal of Risk and Financial Management, 18(12), Artículo 663.",
+      "doi": "https://doi.org/10.3390/jrfm18120663"
+    },
+    {
+      "text": "Hassan, T. A., Mertens, T. M., & Zhang, T. (2023). A risk-based theory of exchange rate stabilization. The Review of Economic Studies, 90(2), 879–911.",
+      "doi": "https://doi.org/10.1093/restud/rdac038"
+    },
+    {
+      "text": "Hecht, A., & Lampenius, N. (2023). How do firms manage their foreign exchange exposure? Journal of Risk and Financial Management, 16(8), Artículo 359.",
+      "doi": "https://doi.org/10.3390/jrfm16080359"
+    },
+    {
+      "text": "Jara, A., & Piña, M. (2023). Exchange rate volatility and the effectiveness of FX interventions: The case of Chile. Latin American Journal of Central Banking, 4(2), Artículo 100086.",
+      "doi": "https://doi.org/10.1016/j.latcb.2023.100086"
+    },
+    {
+      "text": "Jiang, Z., Krishnamurthy, A., & Lustig, H. (2024). Dollar safety and the global financial cycle. The Review of Economic Studies, 91(5), 2878–2915.",
+      "doi": "https://doi.org/10.1093/restud/rdad108"
+    },
+    {
+      "text": "Krohn, I., Mueller, P., & Whelan, P. (2024). Foreign exchange fixings and returns around the clock. The Journal of Finance, 79(1), 541–578.",
+      "doi": "https://doi.org/10.1111/jofi.13306"
+    },
+    {
+      "text": "Kumar, S., Trück, S., & Wellmann, D. (2026). Factors of the term structure of realized risk premiums in the Australian currency forward market. International Review of Economics & Finance, 106, Artículo 105005.",
+      "doi": "https://doi.org/10.1016/j.iref.2026.105005"
+    },
+    {
+      "text": "Lee, T., Moutzouris, I. C., Papapostolou, N. C., & Fatouh, M. (2024). Foreign exchange hedging using regime-switching models: The case of pound sterling. International Journal of Finance & Economics, 29(4), 4813–4835.",
+      "doi": "https://doi.org/10.1002/ijfe.2893"
+    },
+    {
+      "text": "Oyewole, Y. B., Akinola, G. O., Olarewaju, O. M., Bojuwon, M., & Ikulagba, V. T. (2026). Exchange rate volatility and corporate financial stability in Eurozone vs. non-Eurozone firms. Journal of Risk and Financial Management, 19(5), Artículo 352.",
+      "doi": "https://doi.org/10.3390/jrfm19050352"
+    },
+    {
+      "text": "Rime, D., Schrimpf, A., & Syrstad, O. (2022). Covered interest parity arbitrage. The Review of Financial Studies, 35(11), 5185–5227.",
+      "doi": "https://doi.org/10.1093/rfs/hhac026"
+    },
+    {
+      "text": "Sun, Y., Morley, B., & Zeppini, P. (2026). The effects of currency hedging on firm value using a threshold model. International Review of Economics & Finance, 108, Artículo 105323.",
+      "doi": "https://doi.org/10.1016/j.iref.2026.105323"
+    },
+    {
+      "text": "Wang, A. T., & Liang, C.-C. (2024). Exchange rates, credit default swaps and market volatility of emerging markets: Panel CS-ARDL approach. Borsa Istanbul Review, 24(1), 176–186.",
+      "doi": "https://doi.org/10.1016/j.bir.2023.12.001"
+    }
+  ],
+  "dictionary": [
+    [
+      "fecha",
+      "Fecha de la cotización válida (AAAA-MM-DD)."
+    ],
+    [
+      "tc_spot",
+      "Tipo de cambio interbancario de venta, S/ por USD."
+    ],
+    [
+      "tasa_mn",
+      "Tasa interbancaria en soles, % anual."
+    ],
+    [
+      "tasa_me",
+      "Tasa interbancaria en dólares, % anual."
+    ],
+    [
+      "saldo_forwards",
+      "Saldo neto mensual rezagado, millones de USD."
+    ],
+    [
+      "tc_forward_teorico",
+      "Precio calculado por paridad a 30 días, S/ por USD."
+    ],
+    [
+      "punto_swap_teorico",
+      "Forward menos spot, S/ por USD."
+    ],
+    [
+      "volatilidad_spot",
+      "DE móvil de 21 retornos, % anualizado."
+    ],
+    [
+      "periodo_referencia_saldo",
+      "Fecha de fin de mes del dato mensual usado."
+    ],
+    [
+      "fecha_disponibilidad_supuesta_saldo",
+      "Primer día del mes siguiente al saldo."
+    ],
+    [
+      "antiguedad_meses_saldo",
+      "Distancia en meses entre la fila y el saldo."
+    ],
+    [
+      "saldo_t1_exacto",
+      "Indica que la antigüedad es de un mes."
+    ],
+    [
+      "origen_saldo",
+      "Identificador de serie y de regla de alineación."
+    ],
+    [
+      "retorno_log_diario",
+      "Logaritmo de la razón entre spots consecutivos."
+    ],
+    [
+      "n_retornos_ventana",
+      "Cantidad de retornos válidos en la ventana."
+    ]
+  ]
+}

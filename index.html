@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#000000" />
+<script>
+  let theme = 'dark';
+  try { if (localStorage.getItem('estudio-tema') === 'light') theme = 'light'; } catch {}
+  document.documentElement.dataset.theme = theme;
+  document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#000000' : '#f6f5ef';
+</script>
+<meta name="description" content="Investigación interactiva sobre la cobertura cambiaria con forwards a 30 días para una importadora peruana entre 2015 y 2025." />
+<link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+<title>Cobertura cambiaria · Estudio interactivo</title>
+</head>
+<body><div id="root"></div><noscript>Activa JavaScript para explorar la investigación, o <a href="./archivos/articulo.pdf">descarga el artículo completo</a>.</noscript><script type="module" src="/src/main.jsx"></script></body>
+</html>
